@@ -1,0 +1,24 @@
+{
+  "name": "@aletheia/claude-code-memory",
+  "version": "0.1.0",
+  "description": "Claude Code skill scaffolding for shared Aletheia memory.",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "examples",
+    "CLAUDE.md",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check src/index.js && node --check src/claude-code-memory.js && node --check src/aletheia-client.js && node --check examples/basic.js"
+  },
+  "keywords": [
+    "aletheia",
+    "memory",
+    "claude-code",
+    "anthropic"
+  ],
+  "license": "MIT"
+}
+
